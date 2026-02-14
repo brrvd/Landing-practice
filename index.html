@@ -1,0 +1,465 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Образовательный чемпионат VK 2026</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="icon" type="image/x-icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🏆</text></svg>">
+</head>
+<body>
+    <!-- Шапка -->
+    <header class="header">
+        <div class="container">
+            <div class="header-content">
+                <div class="logo">
+                    <div class="logo-icon">VK</div>
+                    <div class="logo-text">
+                        <span class="logo-primary">ВКОНТАКТЕ</span>
+                    </div>
+                </div>
+                
+                <button class="menu-toggle" id="menuToggle" aria-label="Открыть меню">
+                    <span class="menu-line"></span>
+                    <span class="menu-line"></span>
+                    <span class="menu-line"></span>
+                </button>
+                
+                <nav class="nav-menu" id="navMenu">
+                    <ul class="nav-list">
+                        <li><a href="#about" class="nav-link">О чемпионате</a></li>
+                        <li><a href="#directions" class="nav-link">Направления</a></li>
+                        <li><a href="#schedule" class="nav-link">Этапы</a></li>
+                        <li><a href="#prizes" class="nav-link">Призы</a></li>
+                        <li><a href="#contact" class="nav-link">Контакты</a></li>
+                    </ul>
+                    
+                    <a href="#subscribe" class="btn btn-white btn-small">Подписаться на рассылку</a>
+                </nav>
+            </div>
+        </div>
+    </header>
+
+    <section class="hero">
+        <div class="container">
+            <div class="hero-content"> 
+                <h1 class="hero-title">Весенний образовательный чемпионат <span class="year">2026</span></h1>
+                <p class="hero-subtitle">Для студентов колледжей и вузов</p>
+                
+                <div class="hero-dates">
+                    <div class="date-item">
+                        <div class="date-icon">
+                            <i class="fas fa-calendar-alt"></i>
+                        </div>
+                        <div class="date-info">
+                            <span class="date-label">Регистрация до</span>
+                            <span class="date-value">31 марта</span>
+                        </div>
+                    </div>
+                    <div class="date-item">
+                        <div class="date-icon">
+                            <i class="fas fa-flag-checkered"></i>
+                        </div>
+                        <div class="date-info">
+                            <span class="date-label">Окончание</span>
+                            <span class="date-value">15 мая</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <p class="hero-description">
+                    Продемонстрируй свои навыки в дизайне и разработке и получи ценные призы!
+                </p>
+                
+                <div class="hero-buttons">
+                    <a href="#subscribe" class="btn btn-white btn-large">
+                        <i class="fas fa-user-plus"></i> Подписаться на рассылку
+                    </a>
+                    <a href="#about" class="btn btn-outline-white btn-large">
+                        <i class="fas fa-info-circle"></i> Узнать больше
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- О чемпионате -->
+    <section class="section about-section" id="about">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">О чемпионате</h2>
+            </div>
+            
+            <div class="about-content">
+                <div class="about-text">
+                    <p>Образовательный чемпионат VK — это соревнование для студентов, которые хотят развиваться в сфере цифровых технологий и дизайна.</p>
+                    
+                    <p>Мы создаем возможности для молодых специалистов проявить себя, получить обратную связь от экспертов и начать карьеру в VK.</p>
+                    
+                    <div class="stats">
+                        <div class="stat-item">
+                            <span class="stat-number">750K ₽</span>
+                            <span class="stat-label">Призовой фонд</span>
+                        </div>
+                        <div class="stat-divider"></div>
+                        <div class="stat-item">
+                            <span class="stat-number">2</span>
+                            <span class="stat-label">Направления</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- О направлениях -->
+    <section class="section directions-section" id="directions">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Направления</h2>
+                <p class="section-subtitle">Выбери свою специализацию</p>
+            </div>
+            
+            <div class="directions-grid">
+                <div class="direction-card">
+                    <div class="direction-icon">
+                        <i class="fas fa-paint-brush"></i>
+                    </div>
+                    <h3 class="direction-title">Дизайн</h3>
+                    <p class="direction-description">
+                        Создание пользовательских интерфейсов, айдентики проектов и визуальных концепций
+                    </p>
+                    <ul class="direction-list">
+                        <li><i class="fas fa-check"></i> UI/UX дизайн</li>
+                        <li><i class="fas fa-check"></i> Графический дизайн</li>
+                        <li><i class="fas fa-check"></i> Прототипирование</li>
+                    </ul>
+                </div>
+                
+                <div class="direction-card">
+                    <div class="direction-icon">
+                        <i class="fas fa-laptop-code"></i>
+                    </div>
+                    <h3 class="direction-title">Разработка</h3>
+                    <p class="direction-description">
+                        Full-stack разработка, создание веб-приложений и работа с базами данных
+                    </p>
+                    <ul class="direction-list">
+                        <li><i class="fas fa-check"></i> JavaScript/React</li>
+                        <li><i class="fas fa-check"></i> Node.js/Python</li>
+                        <li><i class="fas fa-check"></i> Базы данных</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Этапы -->
+    <section class="section schedule-section" id="schedule">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Этапы чемпионата</h2>
+            </div>
+            
+            <div class="timeline">
+                <div class="timeline-item">
+                    <div class="timeline-marker">
+                        <div class="marker-number">1</div>
+                    </div>
+                    <div class="timeline-content">
+                        <div class="timeline-date">1 — 31 марта</div>
+                        <h3>Регистрация</h3>
+                        <p>Подача заявок, формирование команд</p>
+                    </div>
+                </div>
+                
+                <div class="timeline-item">
+                    <div class="timeline-marker">
+                        <div class="marker-number">2</div>
+                    </div>
+                    <div class="timeline-content">
+                        <div class="timeline-date">1 — 20 апреля</div>
+                        <h3>Отборочный этап</h3>
+                        <p>Выполнение тестового задания по выбранному направлению</p>
+                    </div>
+                </div>
+                
+                <div class="timeline-item">
+                    <div class="timeline-marker">
+                        <div class="marker-number">3</div>
+                    </div>
+                    <div class="timeline-content">
+                        <div class="timeline-date">21 апреля — 10 мая</div>
+                        <h3>Основной этап</h3>
+                        <p>Работа над проектами с поддержкой менторов VK</p>
+                    </div>
+                </div>
+                
+                <div class="timeline-item">
+                    <div class="timeline-marker">
+                        <div class="marker-number">4</div>
+                    </div>
+                    <div class="timeline-content">
+                        <div class="timeline-date">15 мая</div>
+                        <h3>Финал</h3>
+                        <p>Защита проектов перед жюри и награждение победителей</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+<!-- Призы -->
+<section class="section prizes-section" id="prizes">
+    <div class="container">
+        <div class="section-header">
+            <h2 class="section-title">Призы</h2>
+            <p class="section-subtitle">Награды для лучших участников</p>
+        </div>
+        
+        <div class="prizes-grid">
+            <div class="prize-card">
+                <div class="prize-header">
+                    <div class="prize-medal gold">
+                        <i class="fas fa-crown"></i>
+                    </div>
+                    <div class="prize-amount">400 000 ₽</div>
+                </div>
+                
+                <h3 class="prize-title">1 место</h3>
+                <ul class="prize-list">
+                    <li><i class="fas fa-check"></i> Денежный приз</li>
+                    <li><i class="fas fa-check"></i> Стажировка в VK</li>
+					<li><i class="fas fa-check"></i> Устройства от VK</li>
+                </ul>
+            </div>
+            
+            <div class="prize-card">
+                <div class="prize-header">
+                    <div class="prize-medal silver">
+                        <i class="fas fa-medal"></i>
+                    </div>
+                    <div class="prize-amount">250 000 ₽</div>
+                </div>
+                
+                <h3 class="prize-title">2 место</h3>
+                <ul class="prize-list">
+                    <li><i class="fas fa-check"></i> Денежный приз</li>
+                    <li><i class="fas fa-check"></i> Устройства от VK</li>
+                    <li><i class="fas fa-check"></i> Курсы от VK Education</li>
+                </ul>
+            </div>
+            
+            <div class="prize-card">
+                <div class="prize-header">
+                    <div class="prize-medal bronze">
+                        <i class="fas fa-award"></i>
+                    </div>
+                    <div class="prize-amount">100 000 ₽</div>
+                </div>
+                
+                <h3 class="prize-title">3 место</h3>
+                <ul class="prize-list">
+                    <li><i class="fas fa-check"></i> Денежный приз</li>
+                    <li><i class="fas fa-check"></i> Набор мерча</li>
+                    <li><i class="fas fa-check"></i> Сертификат</li>
+                </ul>
+            </div>
+        </div>
+        
+        <!-- Еще призы -->
+        <div class="additional-prizes">
+            <div class="section-header">
+                <h2 class="section-title" style="margin-top: 60px;">Дополнительные награды</h2>
+            </div>
+            
+            <div class="prizes-grid additional-grid">
+                <div class="prize-card">
+                    <div class="prize-header">
+                        <div class="prize-medal purple-gradient">
+                            <i class="fas fa-gift"></i>
+                        </div>
+                        <div class="prize-amount purple">Финалисты</div>
+                    </div>
+                    
+                    <ul class="prize-list">
+                        <li><i class="fas fa-check"></i> Фирменный мерч VK</li>
+                        <li><i class="fas fa-check"></i> Сертификаты на курсы</li>
+                        <li><i class="fas fa-check"></i> Персональная рецензия</li>
+                    </ul>
+                </div>
+                
+                <div class="prize-card">
+                    <div class="prize-header">
+                        <div class="prize-medal green-gradient">
+                            <i class="fas fa-users"></i>
+                        </div>
+                        <div class="prize-amount green">Участники</div>
+                    </div>
+                    
+                    <ul class="prize-list">
+                        <li><i class="fas fa-check"></i> Сертификат участия</li>
+                        <li><i class="fas fa-check"></i> Реальный кейс в портфолио</li>
+                        <li><i class="fas fa-check"></i> Опыт работы над проектом</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+
+<!-- Рассылка -->
+<section class="section subscribe-section" id="subscribe">
+    <div class="container">
+        <div class="subscribe-wrapper">
+            <div class="subscribe-header">
+                <h2 class="subscribe-title">Узнай первым о старте регистрации</h2>
+                <p class="section-subtitle">Подпишись на рассылку и получи уведомление о начале чемпионата</p>
+            </div>
+            
+            <div class="subscribe-content">
+                <form class="subscribe-form" id="subscribeForm">
+                    <div class="form-grid">
+                        <div class="form-group">
+                            <label for="name">ФИО*</label>
+                            <input type="text" id="name" placeholder="Иванов Иван Иванович" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="email">Email*</label>
+                            <input type="email" id="email" placeholder="ivan@example.com" required>
+                        </div>
+                        
+                        <div class="form-group direction-group">
+                            <label>Интересующее направление*</label>
+                            <div class="checkbox-group">
+                                <label class="checkbox-option">
+                                    <input type="checkbox" name="direction" value="design">
+                                    <span class="checkbox-custom"></span>
+                                    <span class="checkbox-label">Дизайн</span>
+                                </label>
+                                
+                                <label class="checkbox-option">
+                                    <input type="checkbox" name="direction" value="development">
+                                    <span class="checkbox-custom"></span>
+                                    <span class="checkbox-label">Разработка</span>
+                                </label>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="countdown-section">
+                        <div class="countdown-card">
+                            <h3><i class="fas fa-bell"></i> Регистрация закончится через</h3>
+                            <div class="countdown" id="countdown">
+                                <div class="countdown-item">
+                                    <span class="countdown-number">27</span>
+                                    <span class="countdown-label">дней</span>
+                                </div>
+                                <div class="countdown-item">
+                                    <span class="countdown-number">12</span>
+                                    <span class="countdown-label">часов</span>
+                                </div>
+                                <div class="countdown-item">
+                                    <span class="countdown-number">20</span>
+                                    <span class="countdown-label">минут</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <button type="submit" class="btn btn-primary btn-block btn-large">
+                        <i class="fas fa-envelope"></i> Подписаться на рассылку
+                    </button>
+                    
+                    <p class="form-note">
+                        Подписываясь, вы соглашаетесь получать информацию о старте регистрации на чемпионат и даете согласие на обработку персональных данных
+                    </p>
+                </form>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Подвал -->
+<footer class="footer" id="contact">
+    <div class="container">
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3 class="footer-title">Чемпионат</h3>
+                <ul class="footer-links">
+                    <li><a href="#about">О проекте</a></li>
+                    <li><a href="#directions">Направления</a></li>
+                    <li><a href="#schedule">Этапы</a></li>
+                    <li><a href="#prizes">Призы</a></li>
+                </ul>
+            </div>
+            
+            <div class="footer-section">
+                <h3 class="footer-title">Участникам</h3>
+                <ul class="footer-links">
+                    <li><a href="#">Правила участия</a></li>
+                    <li><a href="#">Требования к работам</a></li>
+                    <li><a href="#">Критерии оценки</a></li>
+                    <li><a href="#">FAQ</a></li>
+                    <li><a href="#">Поддержка</a></li>
+                </ul>
+            </div>
+            
+            <div class="footer-section">
+                <h3 class="footer-title">Контакты</h3>
+                <ul class="footer-contacts">
+                    <li>
+                        <i class="fas fa-envelope"></i>
+                        <span>championship@vk.com</span>
+                    </li>
+                    <li>
+                        <i class="fas fa-phone"></i>
+                        <span>+7 (800) 555-35-35</span>
+                    </li>
+                </ul>
+            </div>
+        </div>
+        
+        <div class="footer-bottom">
+            <p class="copyright">
+                ©2026 VK Образовательный чемпионат
+            </p>
+            
+            <div class="social-icons">
+                <a href="https://vk.com/insidevk" target="_blank" class="social-icon" aria-label="ВКонтакте">
+                    <i class="fab fa-vk"></i>
+                </a>
+                <a href="https://ok.ru/insidevk" target="_blank" class="social-icon" aria-label="Одноклассники">
+                    <i class="fab fa-odnoklassniki"></i>
+                </a>
+                <a href="https://max.ru/inside_vk" target="_blank" class="social-icon" aria-label="Макс">
+                    <i class="fas fa-play-circle"></i>
+                </a>
+                <a href="https://t.me/inside_vk" target="_blank" class="social-icon" aria-label="Телеграм">
+                    <i class="fab fa-telegram"></i>
+                </a>
+                <a href="https://dzen.ru/vkteam" target="_blank" class="social-icon" aria-label="Дзен">
+                    <i class="fas fa-broadcast-tower"></i>
+                </a>
+                <a href="https://habr.com/ru/companies/vk/articles/" target="_blank" class="social-icon" aria-label="Хабр">
+                    <i class="fas fa-code"></i>
+                </a>
+            </div>
+        </div>
+    </div>
+</footer>
+
+    <!-- Наверх -->
+    <button class="scroll-top" id="scrollTop" aria-label="Наверх">
+        <i class="fas fa-chevron-up"></i>
+    </button>
+
+    <script src="script.js"></script>
+</body>
+</html>
